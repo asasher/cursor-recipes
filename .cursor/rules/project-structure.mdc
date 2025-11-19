@@ -1,0 +1,25 @@
+---
+alwaysApply: true
+---
+
+Here is the folder structure for this project:
+
+```
+recipes/
+├── .cursor/
+│   ├── commands/          # Custom Cursor commands for quick actions
+│   │   ├── create-cursor-command.md         # Meta: Create new commands
+│   │   ├── update-pricelist.md
+│   │   ├── update-pricelist-no-archive.md
+│   │   ├── replace-pricelist.md
+│   │   ├── process-latest-pricelist.md
+│   │   └── view-pricelist-summary.md
+│   └── rules/             # Project-specific rules for AI agents
+├── inbox/                 # Drop zone for incoming price lists
+├── archive/              # Processed/archived price list files
+├── data/                 # Canonical data files
+│   └── canonical_pricelist.csv  # Source of truth for all prices
+├── scripts/              # Utility scripts
+│   └── update_pricelist.py     # Price list management script
+└── README.md
+```

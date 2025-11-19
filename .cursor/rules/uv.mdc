@@ -1,0 +1,25 @@
+---
+alwaysApply: true
+---
+
+- All scripts should be created using `uv` with inline metadata e.g:
+
+```bash
+uv init --script example.py --python 3.13
+```
+
+- All Python dependencies should be managed via `uv` using inline metadata
+
+```bash
+# Add or upgrade dependencies
+uv add --script example.py 'requests<3' 'rich'
+
+# Remove dependencies
+uv remove --script example.py 'requests<3' 'rich'
+```
+
+- All scripts must be run via `uv` e.g
+
+```bash
+uv run example.py
+```
